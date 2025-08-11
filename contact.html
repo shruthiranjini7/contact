@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: courier new;
+        }
+        header{
+            background-color: rgb(220, 242, 25);
+            padding: 20px;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        table{
+            border: 1px solid black;
+            width: 500px;
+            height: 300px;    
+            background-color: rgb(129, 239, 127);
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: 800;
+        }
+        td{
+            padding: 20px;
+            
+        }
+        button{
+            margin-left: 175px;
+            width: 80px;
+            height: 30px;
+            border-radius: 20px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-weight: 600;
+
+        }
+        button:hover{
+            background-color: rgb(26, 208, 38);
+            color: beige;
+        }
+        .sr{
+            background-image: url(img1.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 100vh;
+            align-items: center;
+            display: flex;
+        }
+            
+        
+        .sub{
+          
+            display: flex;
+            margin-left: 27em;
+            
+            
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 align="center">Contact Us</h1>
+    </header>
+   
+       <div class="sr"> 
+    <form>
+        <div class="sub">
+
+        
+        <table  border="1" align="center">
+            <tr>
+                <td><label>Name:</label></td>
+                <td><input type="text" name="Name" value="" required/></td>
+            </tr>
+             <tr>
+                <td><label>Phone No:</label></td>
+                <td><input type="number" name="mobile" value="" required/></td>
+            </tr>
+            <tr>
+                <td><label>E-mail:</label></td>
+                <td><input type="email" name="Email" value="" required/></td>
+            </tr>
+            <tr>
+                <td><label>Subject:</label></td>
+                <td>
+                    <input type="text" name="Subject" value="" required/>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Message:</label></td>
+                <td><textarea required></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="submit">Submit</button></td>
+            </tr>
+        </table>
+        </div>
+    </form>
+    </div>
+    
+</body>
+</html>
